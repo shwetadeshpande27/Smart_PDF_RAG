@@ -1,0 +1,8 @@
+
+
+
+streamlit
+pymupdf
+faiss-cpu
+numpy
+requests
